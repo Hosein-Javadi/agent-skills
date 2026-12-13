@@ -241,5 +241,3 @@ finishing.
         hierarchy all the way to the footer, and zero horizontal overflow or
         clipped display words on desktop and mobile. Apply any fixes in a single
         focused pass.
-
-

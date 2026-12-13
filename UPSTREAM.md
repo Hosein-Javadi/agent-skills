@@ -11,5 +11,5 @@ License: Apache License 2.0 (see LICENSE).
 
 ## Excluded
 
-- 
+-
 ano-banana-parallax — requires Gemini Nano Banana image generation and the Google GenAI SDK/API key, so it is not a provider-neutral skill.
